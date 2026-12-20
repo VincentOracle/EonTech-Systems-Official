@@ -15,14 +15,14 @@ module.exports = [{
     return `${ui.pageHero(ctx, { eyebrow: 'About us', title: 'Technology that empowers, <span class="grad-text">not complicates.</span>', lead: 'EonTech Systems is a Nairobi-based engineering and design studio helping organisations across Kenya and beyond turn ideas into reliable digital systems.', crumbs: [['About']], actions: `<a class="btn btn--primary" href="${u(ctx, 'contact.html#contact-form')}">Work with us${ic('arrow-right')}</a><a class="btn btn--ghost" href="${u(ctx, 'team.html')}">Meet the team</a>` })}
 <section class="sec sec--white" id="who-we-are"><div class="container split">
   <div class="reveal"><p class="eyebrow">Who we are</p><h2>Your trusted IT partner</h2>
-    <p>At EonTech Systems we combine expertise in web, enterprise software, data, AI and cloud with a passion for digital transformation. We take a customer-centric approach — working closely with each client to understand their challenges and deliver solutions that drive measurable results.</p>
+    <p>At EonTech Systems we combine expertise in web, enterprise software, data, AI and cloud with a passion for digital transformation. We take a customer-centric approach, working closely with each client to understand their challenges and deliver solutions that drive measurable results.</p>
     <p>From start-ups to institutions, we maintain the same standards: technical excellence, creative problem-solving and an unwavering commitment to quality. Whether you need a high-converting website, a robust ERP, or a strategic IT roadmap, we deliver scalable systems designed to future-proof your business.</p>
     <ul class="pts" style="grid-template-columns:1fr 1fr"><li>${ic('circle-check')}Founded in ${site.founded}</li><li>${ic('circle-check')}${projects.length} featured projects</li><li>${ic('circle-check')}${industries.length} industries</li><li>${ic('circle-check')}Nairobi-based, globally minded</li></ul></div>
   <div class="media reveal"><img src="${ctx.root}img/about-2.webp" alt="EonTech Systems engineers at work" width="900" height="788" loading="lazy"></div>
 </div></section>
 <section class="sec sec--weave"><div class="container grid g2">
-  <div class="card reveal"><span class="ic-box">${ic('target')}</span><h3>Our mission</h3><p>To empower businesses with cutting-edge technology — ensuring seamless operations and unmatched performance — by delivering solutions that are both scalable and sustainable.</p></div>
-  <div class="card reveal" style="--d:80ms"><span class="ic-box">${ic('eye')}</span><h3>Our vision</h3><p>To become a global leader in technological innovation — creating solutions that transform industries and improve lives, building a more connected, sustainable and equitable world.</p></div>
+  <div class="card reveal"><span class="ic-box">${ic('target')}</span><h3>Our mission</h3><p>To empower businesses with cutting-edge technology, ensuring seamless operations and unmatched performance — by delivering solutions that are both scalable and sustainable.</p></div>
+  <div class="card reveal" style="--d:80ms"><span class="ic-box">${ic('eye')}</span><h3>Our vision</h3><p>To become a global leader in technological innovation, creating solutions that transform industries and improve lives, building a more connected, sustainable and equitable world.</p></div>
 </div></section>
 <section class="sec sec--white"><div class="container">
   ${ui.sectionHead('Our foundation', 'Core values that define us')}
