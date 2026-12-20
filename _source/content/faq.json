@@ -1,0 +1,53 @@
+[
+ {
+  "title": "Products & Services",
+  "items": [
+   [
+    "What services does EonTech Systems offer?",
+    "<p>EonTech Systems provides a comprehensive range of IT services including custom software development, web and mobile app development, UI/UX design, data and AI solutions, IT support, cloud computing services, cybersecurity solutions, and enterprise systems like ERP and CRM implementations.</p>"
+   ],
+   [
+    "How do I choose the right service for my business?",
+    "<p>Our team offers free initial consultations to assess your business needs and recommend the most appropriate solutions. We consider factors like your industry, business size, budget, and specific challenges to suggest the best services for your requirements.</p>"
+   ],
+   [
+    "Do you provide ongoing support after project completion?",
+    "<p>Yes, we offer various maintenance and support packages tailored to your needs. Our support services include bug fixes, performance optimization, security updates, and feature enhancements. We can discuss support options during your project planning phase.</p>"
+   ]
+  ]
+ },
+ {
+  "title": "Pricing & Payments",
+  "items": [
+   [
+    "What is your pricing model?",
+    "<p>We offer flexible pricing models depending on the project scope and duration:</p> <ul> <li><strong>Fixed Price:</strong> For well-defined projects with clear requirements</li> <li><strong>Time & Materials:</strong> For projects requiring flexibility and ongoing development</li> <li><strong>Retainer:</strong> For ongoing support and maintenance</li> <li><strong>Subscription:</strong> For SaaS products and cloud services</li> </ul> <p>Contact us for a customized quote based on your specific needs.</p>"
+   ],
+   [
+    "Do you offer discounts for startups or non-profits?",
+    "<p>Yes, we offer special pricing for startups, non-profit organizations, and educational institutions. Please provide documentation of your status when requesting a quote, and we'll be happy to discuss available discounts and special programs.</p>"
+   ],
+   [
+    "What payment methods do you accept?",
+    "<p>We accept various payment methods including:</p> <ul> <li>Bank transfers (local and international)</li> <li>Credit/debit cards (Visa, Mastercard, American Express)</li> <li>Mobile money (M-Pesa, Airtel Money)</li> <li>Online payment platforms (PayPal, Stripe)</li> </ul>"
+   ]
+  ]
+ },
+ {
+  "title": "Technical Questions",
+  "items": [
+   [
+    "What technologies do you specialize in?",
+    "<p>Our team has expertise in a wide range of technologies:</p> <ul> <li><strong>Frontend:</strong> React, Angular, Vue.js, Flutter</li> <li><strong>Backend:</strong> Node.js, Python (Django, Flask), PHP (Laravel), .NET</li> <li><strong>Mobile:</strong> React Native, Flutter, Swift, Kotlin</li> <li><strong>Databases:</strong> MySQL, PostgreSQL, MongoDB, Firebase</li> <li><strong>Cloud:</strong> AWS, Azure, Google Cloud, DigitalOcean</li> <li><strong>AI/ML:</strong> TensorFlow, PyTorch, OpenAI, Computer Vision</li> </ul>"
+   ],
+   [
+    "How do you ensure the security of our data?",
+    "<p>Data security is our top priority. We implement multiple layers of protection including:</p> <ul> <li>Encryption of data in transit and at rest</li> <li>Regular security audits and penetration testing</li> <li>Role-based access controls</li> <li>Secure coding practices</li> <li>Compliance with industry standards (GDPR, HIPAA where applicable)</li> <li>Secure development environments</li> </ul> <p>We're happy to sign NDAs and discuss specific security requirements for your project.</p>"
+   ],
+   [
+    "What is your development process?",
+    "<p>We follow an agile development methodology with these key phases:</p> <ol> <li><strong>Discovery:</strong> Requirements gathering and analysis</li> <li><strong>Planning:</strong> Project roadmap and technical specifications</li> <li><strong>Design:</strong> UI/UX wireframes and prototypes</li> <li><strong>Development:</strong> Iterative coding with regular demos</li> <li><strong>Testing:</strong> Quality assurance and user acceptance testing</li> <li><strong>Deployment:</strong> Launch and go-live support</li> <li><strong>Maintenance:</strong> Ongoing support and updates</li> </ol> <p>We maintain transparent communication throughout the process with regular updates and feedback sessions.</p>"
+   ]
+  ]
+ }
+]

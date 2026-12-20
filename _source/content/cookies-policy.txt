@@ -1,0 +1,96 @@
+ 
+[h1] Cookies Policy 
+ This Cookies Policy explains what cookies are, how we use them, and
+ your choices regarding cookies.
+[h2] 1. What Are Cookies 
+ Cookies are small text files that are stored on your computer or
+ mobile device when you visit a website. They are widely used to make
+ websites work more efficiently and to provide information to the
+ website owners.
+ Cookies do not typically contain any information that personally
+ identifies a user, but personal information that we store about you
+ may be linked to the information stored in and obtained from
+ cookies.
+[h2] 2. How We Use Cookies 
+We use cookies for several purposes: 
+- 
+ Essential Cookies: Necessary for the website to
+ function properly
+- 
+ Performance Cookies: Help us understand how
+ visitors interact with our website
+- 
+ Functionality Cookies: Enable enhanced
+ functionality and personalization
+- 
+ Targeting Cookies: Used to deliver relevant
+ content and advertisements
+[h2] 3. Types of Cookies We Use 
+ Cookie Name 
+ Purpose 
+ Duration 
+ session_id 
+ Maintains your session state across page requests 
+ Session 
+ _ga 
+ Google Analytics - distinguishes unique users 
+ 2 years 
+ _gid 
+ Google Analytics - distinguishes unique users 
+ 24 hours 
+ _gat 
+ Google Analytics - throttles request rate 
+ 1 minute 
+ cookie_consent 
+ Remembers your cookie preferences 
+ 1 year 
+[h2] 4. Third-Party Cookies 
+ In addition to our own cookies, we may also use various third-party
+ cookies:
+- 
+ Google Analytics: Helps us analyze how users use
+ our site
+- 
+ Google Tag Manager: Helps manage website tags
+- 
+ Facebook Pixel: Helps measure the effectiveness
+ of our advertising
+- 
+ Hotjar: Provides behavior analytics and user
+ feedback
+ These third-party services may place their own cookies on your
+ device. We have no control over these cookies.
+[h2] 5. Your Choices Regarding Cookies 
+ You have several options to control or limit how cookies are used:
+- 
+ Browser settings allow you to accept or reject cookies or notify
+ you when a cookie is set
+- You can delete cookies that have already been set 
+- Browser plugins are available to manage cookies 
+- 
+ You can opt out of third-party cookies using their respective
+ opt-out mechanisms
+ Please note that if you disable cookies, some features of our
+ website may not function properly.
+[h2] 6. Changes to This Cookies Policy 
+ We may update our Cookies Policy from time to time. We will notify
+ you of any changes by posting the new Cookies Policy on this page
+ and updating the "Last Updated" date.
+ You are advised to review this Cookies Policy periodically for any
+ changes.
+[h2] 7. Contact Us 
+ If you have any questions about this Cookies Policy, please contact
+ us:
+- By email: privacy@eontechsystems.com 
+- By phone: +254 768 653 509 
+- By mail: Nairobi, Kenya, 00100 
+Last updated: June 2025 
+ We use cookies to enhance your experience on our website. By clicking
+ "Accept", you consent to our use of cookies in accordance with our
+ Cookies Policy .
+ Settings
+ Reject
+ Accept
+ Empowering businesses with innovative IT solutions and digital
+ transformation strategies since 2022.
+ 

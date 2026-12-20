@@ -1,0 +1,8 @@
+{
+  "name": "eontech-systems-site",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Static-site generator for the EonTech Systems website. Run `npm install` once, then `npm run build`.",
+  "scripts": { "build": "node build.js" },
+  "devDependencies": { "esbuild": "^0.25.0" }
+}
