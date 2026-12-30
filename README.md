@@ -1,4 +1,4 @@
-# EonTech Systems — Website (v2)
+# EonTech Systems — Website (V2)
 
 Static, dependency-free site (no Bootstrap/jQuery). Upload the **contents of this folder** to your host (cPanel `public_html`, Netlify, etc.). Open `index.html` via any local server to preview (e.g. `python3 -m http.server`).
 
